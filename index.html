@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Penjualan Spare Part Motor</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        marquee {
+            color: #ecf0f1;
+            font-size: 0.9em; /* Gold color for the marquee */
+        }
+        nav {
+            text-align: center;
+            margin: 15px 0;
+            background: #34495e;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            flex: 1;
+            display: flex;
+            min-height: 0;
+        }
+        .sidebar {
+            width: 25%;
+            background: #ecf0f1;
+            padding: 25px;
+            box-sizing: border-box;
+            border-right: 1px solid #bdc3c7;
+        }
+        .sidebar ul {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        .sidebar li {
+            margin-bottom: 10px;
+        }
+        .sidebar a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            display: block;
+        }
+        .main-content {
+            flex: 1;
+            padding: 20px;
+        }
+        .main-content h2 {
+            text-align: center;
+            color: #333;
+        }
+        .product {
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e0e0e0;
+        }
+        .product:hover {
+            box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+        }
+        .product img {
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            cursor: pointer;
+            margin-bottom: 15px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        footer {
+            background: #2c3e50;
+            padding: 20px 10px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SPARE PART MOTOR AGUNG</h1>
+        <marquee behavior="scroll" direction="left">Promo Bagi Pembelian Pertama 30%</marquee>
+    </header>
+            
+    <nav>
+        <a href="index.html">Produk</a> |
+        <a href="transaction.html">Transaksi</a> |
+        <a href="about.html">Tentang Kami</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <ul>
+                <li><a href="#">Menerima Jasa Layanan</a></li>
+                <li><a href="#">Bore Up</a></li>
+                <li><a href="#">Tune Up</a></li>
+                <li><a href="#">Remap Ecu</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="mailto:agungalfani39@gmail.com">Kontak kami di agungalfani39@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <h2>Produk Kami</h2>
+            <hr>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; width: 100%">
+                <div class="product">
+                    <p><strong>Baut Titanium</strong></p>
+                    <a href="transaction.html"> <!-- Link to transaction page -->
+                        <img src="titanium.jpg" alt="Baut Titanium" />
+                    </a>
+                    <p><b>Harga</b></p>
+                    <p>Rp. 50.000</p>
+                    <p><a href="transaction.html" style="display: block; padding: 10px; background: #3498db; color: white; border-radius: 5px; text-decoration: none; font-weight: bold; margin-top: 15px;">Beli Sekarang</a></p>
+                </div>
+
+                <div class="product">
+                    <p><strong>Knalpot Racing inlet 38</strong></p>
+                    <a href="transaction.html"> <!-- Link to transaction page -->
+                        <img src="knalpot.jpg" alt="Knalpot Racing" />
+                    </a>
+                    <p><b>Harga</b></p>
+                    <p>Rp. 1.200.000</p>
+                    <p><a href="transaction.html" style="display: inline-block; padding: 8px 20px; background: #3498db; color: white; border-radius: 20px; text-decoration: none; font-weight: bold;">Beli Sekarang</a></p>
+                </div>
+
+                <div class="product">
+                    <p><strong>Velg X1R Vario 125</strong></p>
+                    <a href="transaction.html"> <!-- Link to transaction page -->
+                        <img src="velg x1r.jpg" alt="Velg X1R" />
+                    </a>
+                    <p><b>Harga</b></p>
+                    <p>Rp. 1.500.000</p>
+                    <p><a href="transaction.html" style="display: inline-block; padding: 8px 20px; background: #3498db; color: white; border-radius: 20px; text-decoration: none; font-weight: bold;">Beli Sekarang</a></p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; Toko SparePart terkeren di Indonesia 2025</p>
+    </footer>
+</body>
+</html>
